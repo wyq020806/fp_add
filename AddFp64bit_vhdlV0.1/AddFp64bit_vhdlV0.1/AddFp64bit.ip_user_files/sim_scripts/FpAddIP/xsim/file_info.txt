@@ -1,0 +1,1 @@
+FpAddIP.vhd,vhdl,xil_defaultlib,../../../ip/FpAddIP/sim/FpAddIP.vhd,

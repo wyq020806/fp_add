@@ -1,0 +1,319 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Fri Aug  1 09:31:10 2025
+# Process ID: 9372
+# Current directory: D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1
+# Command line: vivado.exe -log AddFp64bit.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source AddFp64bit.tcl
+# Log file: D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/AddFp64bit.vds
+# Journal file: D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source AddFp64bit.tcl -notrace
+Command: synth_design -top AddFp64bit -part xc7a15ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a15ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a15ti'
+INFO: [Device 21-403] Loading part xc7a15ticsg324-1L
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 27684
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1036.348 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'AddFp64bit' [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources/FpAdd.vhd:22]
+INFO: [Synth 8-3491] module 'FpAddIP' declared at 'd:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources_1/ip/FpAddIP/synth/FpAddIP.vhd:59' bound to instance 'FpAddIPu' of component 'FpAddIP' [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources/FpAdd.vhd:60]
+INFO: [Synth 8-638] synthesizing module 'FpAddIP' [d:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources_1/ip/FpAddIP/synth/FpAddIP.vhd:71]
+	Parameter C_XDEVICEFAMILY bound to: artix7 - type: string 
+	Parameter C_PART bound to: xc7a15ticsg324-1L - type: string 
+	Parameter C_HAS_ADD bound to: 1 - type: integer 
+	Parameter C_HAS_SUBTRACT bound to: 0 - type: integer 
+	Parameter C_HAS_MULTIPLY bound to: 0 - type: integer 
+	Parameter C_HAS_DIVIDE bound to: 0 - type: integer 
+	Parameter C_HAS_SQRT bound to: 0 - type: integer 
+	Parameter C_HAS_COMPARE bound to: 0 - type: integer 
+	Parameter C_HAS_FIX_TO_FLT bound to: 0 - type: integer 
+	Parameter C_HAS_FLT_TO_FIX bound to: 0 - type: integer 
+	Parameter C_HAS_FLT_TO_FLT bound to: 0 - type: integer 
+	Parameter C_HAS_RECIP bound to: 0 - type: integer 
+	Parameter C_HAS_RECIP_SQRT bound to: 0 - type: integer 
+	Parameter C_HAS_ABSOLUTE bound to: 0 - type: integer 
+	Parameter C_HAS_LOGARITHM bound to: 0 - type: integer 
+	Parameter C_HAS_EXPONENTIAL bound to: 0 - type: integer 
+	Parameter C_HAS_FMA bound to: 0 - type: integer 
+	Parameter C_HAS_FMS bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ADD bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_SUB bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ACCUMULATOR_A bound to: 0 - type: integer 
+	Parameter C_HAS_UNFUSED_MULTIPLY_ACCUMULATOR_S bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_A bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_S bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_PRIMITIVE_A bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUMULATOR_PRIMITIVE_S bound to: 0 - type: integer 
+	Parameter C_A_WIDTH bound to: 64 - type: integer 
+	Parameter C_A_FRACTION_WIDTH bound to: 53 - type: integer 
+	Parameter C_B_WIDTH bound to: 64 - type: integer 
+	Parameter C_B_FRACTION_WIDTH bound to: 53 - type: integer 
+	Parameter C_C_WIDTH bound to: 64 - type: integer 
+	Parameter C_C_FRACTION_WIDTH bound to: 53 - type: integer 
+	Parameter C_RESULT_WIDTH bound to: 64 - type: integer 
+	Parameter C_RESULT_FRACTION_WIDTH bound to: 53 - type: integer 
+	Parameter C_COMPARE_OPERATION bound to: 8 - type: integer 
+	Parameter C_LATENCY bound to: 14 - type: integer 
+	Parameter C_OPTIMIZATION bound to: 1 - type: integer 
+	Parameter C_MULT_USAGE bound to: 2 - type: integer 
+	Parameter C_BRAM_USAGE bound to: 0 - type: integer 
+	Parameter C_RATE bound to: 1 - type: integer 
+	Parameter C_ACCUM_INPUT_MSB bound to: 32 - type: integer 
+	Parameter C_ACCUM_MSB bound to: 32 - type: integer 
+	Parameter C_ACCUM_LSB bound to: -31 - type: integer 
+	Parameter C_HAS_UNDERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_INVALID_OP bound to: 0 - type: integer 
+	Parameter C_HAS_DIVIDE_BY_ZERO bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUM_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_ACCUM_INPUT_OVERFLOW bound to: 0 - type: integer 
+	Parameter C_HAS_ACLKEN bound to: 0 - type: integer 
+	Parameter C_HAS_ARESETN bound to: 0 - type: integer 
+	Parameter C_THROTTLE_SCHEME bound to: 3 - type: integer 
+	Parameter C_HAS_A_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_A_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_B bound to: 1 - type: integer 
+	Parameter C_HAS_B_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_B_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_C bound to: 0 - type: integer 
+	Parameter C_HAS_C_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_C_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_OPERATION_TLAST bound to: 0 - type: integer 
+	Parameter C_HAS_RESULT_TUSER bound to: 0 - type: integer 
+	Parameter C_HAS_RESULT_TLAST bound to: 0 - type: integer 
+	Parameter C_TLAST_RESOLUTION bound to: 0 - type: integer 
+	Parameter C_A_TDATA_WIDTH bound to: 64 - type: integer 
+	Parameter C_A_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_B_TDATA_WIDTH bound to: 64 - type: integer 
+	Parameter C_B_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_C_TDATA_WIDTH bound to: 64 - type: integer 
+	Parameter C_C_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_OPERATION_TDATA_WIDTH bound to: 8 - type: integer 
+	Parameter C_OPERATION_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_RESULT_TDATA_WIDTH bound to: 64 - type: integer 
+	Parameter C_RESULT_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_FIXED_DATA_UNSIGNED bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'floating_point_v7_1_10' declared at 'd:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources_1/ip/FpAddIP/hdl/floating_point_v7_1_rfs.vhd:94738' bound to instance 'U0' of component 'floating_point_v7_1_10' [d:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources_1/ip/FpAddIP/synth/FpAddIP.vhd:208]
+INFO: [Synth 8-256] done synthesizing module 'FpAddIP' (27#1) [d:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources_1/ip/FpAddIP/synth/FpAddIP.vhd:71]
+INFO: [Synth 8-3491] module 'RAM1024x64' declared at 'D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/.Xil/Vivado-9372-wyq/realtime/RAM1024x64_stub.vhdl:5' bound to instance 'RAM1024x64u1' of component 'RAM1024x64' [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources/FpAdd.vhd:71]
+INFO: [Synth 8-638] synthesizing module 'RAM1024x64' [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/.Xil/Vivado-9372-wyq/realtime/RAM1024x64_stub.vhdl:19]
+INFO: [Synth 8-3491] module 'RAM1024x64' declared at 'D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/.Xil/Vivado-9372-wyq/realtime/RAM1024x64_stub.vhdl:5' bound to instance 'RAM1024x64u2' of component 'RAM1024x64' [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources/FpAdd.vhd:83]
+INFO: [Synth 8-3491] module 'RAM1024x64' declared at 'D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/.Xil/Vivado-9372-wyq/realtime/RAM1024x64_stub.vhdl:5' bound to instance 'RAM1024x64u3' of component 'RAM1024x64' [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources/FpAdd.vhd:95]
+WARNING: [Synth 8-614] signal 'AB' is read in the process but is not in the sensitivity list [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources/FpAdd.vhd:151]
+WARNING: [Synth 8-614] signal 'AddOutIpFlag' is read in the process but is not in the sensitivity list [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources/FpAdd.vhd:151]
+WARNING: [Synth 8-614] signal 'iCount3' is read in the process but is not in the sensitivity list [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources/FpAdd.vhd:151]
+INFO: [Synth 8-256] done synthesizing module 'AddFp64bit' (28#1) [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources/FpAdd.vhd:22]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1129.039 ; gain = 92.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1129.039 ; gain = 92.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1129.039 ; gain = 92.691
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 1129.039 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 259 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/.Xil/Vivado-9372-wyq/RAM1024x64/RAM1024x64/RAM1024x64_in_context.xdc] for cell 'RAM1024x64u1'
+Finished Parsing XDC File [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/.Xil/Vivado-9372-wyq/RAM1024x64/RAM1024x64/RAM1024x64_in_context.xdc] for cell 'RAM1024x64u1'
+Parsing XDC File [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/.Xil/Vivado-9372-wyq/RAM1024x64/RAM1024x64/RAM1024x64_in_context.xdc] for cell 'RAM1024x64u2'
+Finished Parsing XDC File [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/.Xil/Vivado-9372-wyq/RAM1024x64/RAM1024x64/RAM1024x64_in_context.xdc] for cell 'RAM1024x64u2'
+Parsing XDC File [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/.Xil/Vivado-9372-wyq/RAM1024x64/RAM1024x64/RAM1024x64_in_context.xdc] for cell 'RAM1024x64u3'
+Finished Parsing XDC File [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/.Xil/Vivado-9372-wyq/RAM1024x64/RAM1024x64/RAM1024x64_in_context.xdc] for cell 'RAM1024x64u3'
+Parsing XDC File [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1129.039 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 33 instances were transformed.
+  FDE => FDRE: 33 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1129.039 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1129.039 ; gain = 92.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a15ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1129.039 ; gain = 92.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property DONT_TOUCH = true for FpAddIPu. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RAM1024x64u1. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RAM1024x64u2. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for RAM1024x64u3. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1129.039 ; gain = 92.691
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-327] inferring latch for variable 'NxtState_reg' [D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.srcs/sources/FpAdd.vhd:131]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1129.039 ; gain = 92.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 45 (col length:60)
+BRAMs: 50 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1129.039 ; gain = 92.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1194.746 ; gain = 158.398
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1196.488 ; gain = 160.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1225.113 ; gain = 188.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1225.617 ; gain = 189.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1225.617 ; gain = 189.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1225.617 ; gain = 189.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1225.617 ; gain = 189.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1225.617 ; gain = 189.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1225.617 ; gain = 189.270
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |RAM1024x64    |         3|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |RAM1024x64_bbox |     3|
+|4     |BUFG            |     1|
+|5     |CARRY4          |    24|
+|6     |DSP48E1         |     3|
+|9     |LUT1            |     9|
+|10    |LUT2            |    76|
+|11    |LUT3            |   115|
+|12    |LUT4            |   145|
+|13    |LUT5            |   136|
+|14    |LUT6            |   332|
+|15    |MUXCY           |   130|
+|16    |MUXF7           |    10|
+|17    |MUXF8           |     1|
+|18    |SRL16E          |    90|
+|19    |XORCY           |    44|
+|20    |FDE             |    33|
+|21    |FDRE            |   862|
+|22    |IBUF            |   101|
+|23    |OBUF            |    65|
++------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 1225.617 ; gain = 189.270
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:18 . Memory (MB): peak = 1225.617 ; gain = 189.270
+Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1225.617 ; gain = 189.270
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 1225.617 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 245 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1225.617 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 71 instances were transformed.
+  (MUXCY,XORCY) => CARRY4: 38 instances
+  FDE => FDRE: 33 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+26 Infos, 4 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1225.617 ; gain = 189.270
+INFO: [Common 17-1381] The checkpoint 'D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.runs/synth_1/AddFp64bit.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file AddFp64bit_utilization_synth.rpt -pb AddFp64bit_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Aug  1 09:31:37 2025...

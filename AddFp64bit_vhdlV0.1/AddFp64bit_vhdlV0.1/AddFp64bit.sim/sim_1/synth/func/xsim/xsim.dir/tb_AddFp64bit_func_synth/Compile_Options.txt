@@ -1,0 +1,1 @@
+-wto "d340a9103d4345de8504a37efaaa4e2a" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "tb_AddFp64bit_func_synth" "xil_defaultlib.tb_AddFp64bit" -log "elaborate.log" 

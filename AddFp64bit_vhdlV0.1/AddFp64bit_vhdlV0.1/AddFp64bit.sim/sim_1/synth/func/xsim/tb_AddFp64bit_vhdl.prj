@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"tb_AddFp64bit_func_synth.vhd" \
+"../../../../../AddFp64bit.srcs/sim/tb_FpAdd.vhd" \
+
+# Do not sort compile order
+nosort

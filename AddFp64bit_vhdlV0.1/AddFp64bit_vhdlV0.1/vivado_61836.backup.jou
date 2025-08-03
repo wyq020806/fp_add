@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sun Aug  3 04:46:11 2025
+# Process ID: 61836
+# Current directory: D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent43736 D:\fpga\project\fpadd2\AddFp64bit_vhdlV0.1\AddFp64bit_vhdlV0.1\AddFp64bit.xpr
+# Log file: D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/vivado.log
+# Journal file: D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/fpga/project/fpadd2/AddFp64bit_vhdlV0.1/AddFp64bit_vhdlV0.1/AddFp64bit.xpr
+update_compile_order -fileset sources_1
+launch_simulation -mode post-synthesis -type functional
